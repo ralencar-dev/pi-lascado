@@ -1,0 +1,61 @@
+:root{
+    --blue: #006FFF;
+    
+}
+
+.head{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px;
+    font-family: "Roboto", sans-serif;
+    border-bottom: 1px solid lightgray;
+}
+
+.logo{
+    width: 55px;
+    height: 55px;
+}
+
+.btn-dashboard{
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    background-color: white;
+    margin-right: 10px;
+}
+
+.btn-login{
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    background-color: var(--blue);
+}
+
+.btn-dashboard:hover{
+    cursor: pointer;
+}
+
+.btn-login:hover{
+    cursor: pointer;
+}
+
+.btn-login:active{
+    background-color: #3289fc;
+}
+
+.btn-login,
+.btn-dashboard {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-login:hover{
+    background-color: #0853b6;
+}
+
+.btn-dashboard:hover{
+    text-decoration: underline;
+}

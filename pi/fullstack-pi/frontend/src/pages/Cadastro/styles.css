@@ -1,0 +1,132 @@
+:root {
+    --blue: #006FFF;
+    --cinza: #D5D5D5;
+    --cinza-p: #847E7E;
+    --bg-form: #ffffff;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fa;
+    margin: 0;
+    padding: 0;
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-left: 110px;
+}
+
+.logo-name{
+    font-size: 36px;
+    font-weight: bold;
+    color: var(--blue);
+}
+
+.logo-cadastro{
+    font-size: 20px;
+}
+
+
+.cadastro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+.cabeca img {
+    width: 80px;
+    margin-bottom: 5px;
+}
+
+.cabeca .logo {
+    color: var(--blue);
+    font-size: 24px;
+    margin: 0;
+}
+
+.cabeca h2 {
+    color: var(--cinza-p);
+    font-size: 20px;
+    margin: 5px 0 0 0;
+}
+
+.cadastro form {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    background-color: var(--bg-form);
+    padding: 40px 50px;
+    width: 400px;
+    gap: 15px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.cadastro label {
+    color: var(--cinza-p);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.cadastro input,
+.cadastro select {
+    width: 100%;
+    border: 1px solid var(--cinza);
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cadastro input:focus,
+.cadastro select:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 2px rgba(0, 111, 255, 0.2);
+    outline: none;
+}
+
+.ap-bloc {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.ap-bloc label {
+    flex: 1;
+}
+
+.ap-bloc input {
+    flex: 1;
+}
+
+.btn-cadastrar {
+    background-color: var(--blue);
+    width: 100%;
+    padding: 12px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-cadastrar:hover {
+    background-color: #0056cc;
+    transform: scale(1.02);
+}
+
+.btn-cadastrar:active {
+    transform: scale(0.98);
+}

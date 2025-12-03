@@ -1,0 +1,66 @@
+:root{
+    --blue: #006FFF;
+    --cinza: #D5D5D5;
+    --cinza-p: #847E7E
+}
+
+.login{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px;
+    gap: 10px;
+}
+
+
+.login form{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    margin: 10px;
+    padding: 50px;
+    width: 400px;
+    gap: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.login input{
+    border: 1px solid var(--cinza);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.login .btn-entrar{
+    background-color: #006FFF;
+    width: 100%;
+    padding: 10px;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.login form img{
+   margin-left: 39%;
+}
+
+.login form h1{
+    font-size: 36px;
+    font-weight: bold;
+    color: var(--blue);
+}
+
+.login form input{
+    width: 100%;
+}
+
+.cadastrar-link{
+    color: #006FFF;
+    font-weight: bold;
+}
+
+.cadastrar-link:hover{
+    color: #0358c7;
+    text-decoration: underline;
+}

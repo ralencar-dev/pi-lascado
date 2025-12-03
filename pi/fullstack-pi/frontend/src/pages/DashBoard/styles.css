@@ -1,0 +1,231 @@
+:root{
+    --green: #00EA5A;
+}
+
+.header-dashboard{
+    padding: 1.5rem 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid var(--cinza);
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo h1{
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.btn-header{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.btn-header button{
+    font-size: 18px;
+    padding: 1rem;
+}
+
+.btn-header div{
+    background-color: var(--green);
+    padding: 0.5rem;
+    border-radius: 18px;
+    color: white;
+    font-weight: 500;
+}
+
+.container-totais{
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.container-totais div{
+    padding: 1.5rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    width: 250px;
+    margin-top: 1rem;
+}
+
+.container-totais div p{
+    font-size: 20px;
+    color: var(--cinza-p);
+}
+
+.container-totais div h1{
+    font-weight: bold;
+    margin-top: 2rem;
+    font-size: 40px;
+}
+
+.box-aguardando h1{
+    color: #FFB956;
+}
+
+.box-retiradas h1{
+    color: var(--blue);
+}
+
+.box-entregues h1{
+    color: var(--green);
+}
+
+.pesquisa{
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.pesquisa div{
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 3rem;
+    border-radius: 10px;
+    width: 81%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.pesquisa input{
+    border: 1.5px solid var(--cinza);
+    border-radius: 8px;
+    width: 80%;
+    padding: 0.8rem 3rem;
+}
+
+.pesquisa button{
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    border: 1.5px solid var(--cinza);
+    border-radius: 8px;
+    font-size: 18px;
+    width: 15%;
+    justify-content: center;
+}
+
+.minhas-entregas{
+    display: flex;
+    flex-direction: column;
+    margin-left: 8%;
+    padding: 2rem;
+}
+
+.minhas-entregas h1{
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.box-encomendas{
+    display: flex;
+    flex-direction: column;
+    width: 91.5%;
+    border-radius: 10px;
+    margin-top: 2rem;
+    border-left: 4px solid var(--blue);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 10px;
+}
+
+.cod-ap{
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+}
+.trans-che{
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 1px solid var(--cinza);
+    padding: 10px;
+}
+
+.btn-confirmar-retirada{
+    padding: 10px;
+    background-color: var(--blue);
+    color: white;
+    border-radius: 5px;
+    margin-top: 10px;
+    
+}
+
+.header-box{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 1rem 2rem;
+    justify-content: space-between;
+}
+
+.header-box h1{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.header-box .status{
+    background-color: #FFB956;
+    color: white;
+    font-weight: 600;
+    padding: 0.5rem;
+    border-radius: 20px;
+}
+
+.form-cadastro {
+    margin: 2rem auto;
+    width: 80%;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: #fff;
+}
+
+.form-cadastro h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: var(--blue);
+}
+
+.form-cadastro form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-cadastro input {
+    border: 1.5px solid var(--cinza);
+    border-radius: 8px;
+    padding: 0.8rem 1rem;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.form-cadastro input:focus {
+    border-color: var(--blue);
+}
+
+.form-cadastro button {
+    background-color: var(--green);
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 0.8rem;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form-cadastro button:hover {
+    background-color: #00c94a;
+}
